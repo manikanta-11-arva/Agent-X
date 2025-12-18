@@ -1,0 +1,5 @@
+{
+  "name": "AgentX: RL-Powered Adaptive Agent Simulator",
+  "description": "An interactive Reinforcement Learning dashboard demonstrating the LinUCB algorithm in a non-stationary, drifting environment. Visualizes real-time adaptation, moving rewards, and cumulative regret.",
+  "requestFramePermissions": []
+}
